@@ -34,7 +34,7 @@ The design is based on a modular approach. A module is an entity which adds valu
 
 Each module is implemented as a separate .NET project. The final assemblies are loaded by a bootstrapper. Mosaic would not crash if a module is missing. It would just start without it and continue initializing all other modules.
 
-## # A shell composes all modules and visualizes it as a graph. The nodes (=modules) can be moved to provide an impression of the real platform outline. A click on a node navigates into the more detailed module view.
+A shell composes all modules and visualizes it as a graph. The nodes (=modules) can be moved to provide an impression of the real platform outline. A click on a node navigates into the more detailed module view.
 ![](http://i.imgur.com/uR7HfxT.png)
 
 The homescreen provides already all useful informations like current item count, warnings and alarms. A click on an arrow would manually stop the item flow to a specific module.
